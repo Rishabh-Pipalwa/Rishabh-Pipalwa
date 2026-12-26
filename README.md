@@ -10,7 +10,15 @@
  
 <p align="center">
   <a href="https://www.linkedin.com/in/rishabhpipalwa"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:rishabhpipalws@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:rishabhpipalwa@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+ 
+ 
+<p align="center">
+  <img src="https://img.shields.io/badge/Production%20AI%20Engines-13-2C5364?style=for-the-badge" alt="13 production AI engines" />
+  <img src="https://img.shields.io/badge/AI%20Domains-4-203A43?style=for-the-badge" alt="4 AI domains" />
+  <img src="https://img.shields.io/badge/Publications-10-0F2027?style=for-the-badge" alt="10 publications" />
+  <img src="https://img.shields.io/badge/NASA--backed-Research-0B3D91?style=for-the-badge&logo=nasa&logoColor=white" alt="NASA-backed research" />
 </p>
  
 ---
@@ -19,10 +27,39 @@
  
 - 💼 Leading AI architecture and R&D for **algorithmic trading** at [Megaserve Technology](https://www.megaserve.tech)
 - 📈 Building **low-latency trading frameworks, quantitative models and time-series forecasting**
-- 🤖 Working with **LLMs, GANs, RAG and deep reinforcement learning**
+- 🤖 Working with **LLMs, GANs, diffusion models, RAG and deep reinforcement learning**
 - 🏙 Led **13 AI engines** for smart city initiatives of MOMRA, Saudi Arabia
 - 🌍 Researched **PM2.5 forecasting** at IIT Delhi in a NASA-backed project
-- 🤝 Let's connect on deep-tech R&D and scaling AI teams
+- 🤝 Let’s connect on deep-tech R&D and scaling AI teams
+ 
+> **The model is the easy 10%.** The other 90% is finding what the data hides, knowing a real result from luck, and designing systems that fail safely.
+ 
+---
+ 
+### 🗂 Selected Work
+ 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📈 Algorithmic Trading ML Stack</h4>
+      Time-series models, a regime-aware feature platform, synthetic market data and LLM sentiment pipelines.
+    </td>
+    <td width="50%" valign="top">
+      <h4>🏙 MOMRA Smart-City AI</h4>
+      13 engines for object detection, segmentation, spatial analytics and a RAG citizen assistant.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🌍 PM2.5 Forecasting, Kolkata</h4>
+      NASA-backed spatio-temporal ML combining satellite, weather and ground data, presented through the AGU.
+    </td>
+    <td width="50%" valign="top">
+      <h4>🛡 ML Governance & Model Health</h4>
+      Leakage checks, output scoring, decay monitoring and agentic code review.
+    </td>
+  </tr>
+</table>
  
 ---
  
@@ -92,6 +129,7 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
  
 #### 🧰 Frameworks & Tools
+![ClearML](https://img.shields.io/badge/ClearML-14AA8C?style=flat)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FF9D00?style=flat&logo=huggingface&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
@@ -100,25 +138,39 @@
  
 ---
  
-### 📚 Publications
+### 📚 Selected Publications
  
-- Forecasting Ambient PM2.5 for megacity Kolkata using Machine Learning Model (AGU)
-- Prediction of Heart Disease using Modified Hybrid Classifiers
-- Design of an IoT-Based Mobile Healthcare Unit Using a Self-Regulated react.js Database and Arduino
+- **2024** · An unmanned automated railway level-crossing traffic control system using ultrasonic and infrared sensors · *Int. J. Wireless & Mobile Computing 26(4)*
+- **2023** · Prediction of heart disease using a modified hybrid classifier · *Informatica 47(1)*
+- **2023** · Optimizing dynamic ride sharing with multiple objectives · *SN Computer Science 4(6)*
+- **2022** · Forecasting ambient PM2.5 for megacity Kolkata using a machine-learning model · *AGU Fall Meeting*
+- **2022** · Design of an IoT-based mobile healthcare unit using a self-regulated React.js database and Arduino · *Springer AICII*
 - Nav4Peds: A Design to Navigate Pedestrian Movement in Railway Station
-- Optimizing Dynamic Ride Sharing with Multiple Objectives
+ 
+[Google Scholar](https://scholar.google.com/citations?user=6jcJJqAAAAAJ) · [ORCID](https://orcid.org/0000-0002-9955-4024) · [dblp](https://dblp.org/pid/361/2061.html)
  
 ---
  
-### 📊 GitHub Stats
+### 🎓 Education
+ 
+- **IIT Delhi**, Computer Science (2022 – 2023)
+- **Amity University**, BCA & MCA, Computer Science (2018 – 2023)
+ 
+---
+ 
+<details>
+<summary><b>📊 GitHub Stats</b></summary>
+<br>
  
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Rishabh-Pipalwa&show_icons=true&theme=radical)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Rishabh-Pipalwa&layout=compact&theme=radical)
+ 
+</details>
  
 ---
  
 ### 🌐 Connect With Me
  
 - [LinkedIn](https://www.linkedin.com/in/rishabhpipalwa)
-- 📧 Email: rishabhpipalws@gmail.com
+- 📧 Email: rishabhpipalwa@gmail.com
  
